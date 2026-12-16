@@ -1,2 +1,1 @@
-185.225.68.232,443,HU,ATW Internet Kft
 180.149.37.38,8443,HU,GCore Labs SA
